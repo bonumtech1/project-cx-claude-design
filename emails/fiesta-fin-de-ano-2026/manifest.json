@@ -1,0 +1,57 @@
+[
+  {
+    "slug": "1-save-the-date",
+    "titulo": "Fiesta de Fin de Año 2026 · 1 Save the date",
+    "cuando": "Miércoles 11 de noviembre · 10:00 a.m. Miami",
+    "envio_utc": "2026-11-11T15:00:00Z",
+    "asunto": "📅 Save the date: Fiesta de Fin de Año Bonum",
+    "preheader": "Miércoles 9 de diciembre · 4:00 p.m. Miami. Reserva el espacio.",
+    "archivo": "1-save-the-date.html",
+    "mailchimp_id": "446b9d2ac8",
+    "mailchimp_web_id": 9309873
+  },
+  {
+    "slug": "2-dia-antes",
+    "titulo": "Fiesta de Fin de Año 2026 · 2 Un día antes",
+    "cuando": "Martes 8 de diciembre · 10:00 a.m. Miami",
+    "envio_utc": "2026-12-08T15:00:00Z",
+    "asunto": "Mañana es nuestra Fiesta de Fin de Año Bonum ✨",
+    "preheader": "Miércoles 9 de diciembre · 4:00 p.m. Miami. Aquí tienes el enlace.",
+    "archivo": "2-dia-antes.html",
+    "mailchimp_id": "7bc59b80b7",
+    "mailchimp_web_id": 9309874
+  },
+  {
+    "slug": "3-mismo-dia",
+    "titulo": "Fiesta de Fin de Año 2026 · 3 Mismo día",
+    "cuando": "Miércoles 9 de diciembre · 9:00 a.m. Miami",
+    "envio_utc": "2026-12-09T14:00:00Z",
+    "asunto": "Hoy es la Fiesta de Fin de Año Bonum 🎉",
+    "preheader": "Nos vemos hoy a las 4:00 p.m. Miami en Google Meet.",
+    "archivo": "3-mismo-dia.html",
+    "mailchimp_id": "0dee514f1e",
+    "mailchimp_web_id": 9309875
+  },
+  {
+    "slug": "4-una-hora-antes",
+    "titulo": "Fiesta de Fin de Año 2026 · 4 Una hora antes",
+    "cuando": "Miércoles 9 de diciembre · 3:00 p.m. Miami",
+    "envio_utc": "2026-12-09T20:00:00Z",
+    "asunto": "⏰ En 1 hora comienza nuestra Fiesta de Fin de Año",
+    "preheader": "Ten a mano el enlace, tu detalle festivo y tu bebida para el brindis.",
+    "archivo": "4-una-hora-antes.html",
+    "mailchimp_id": "88b47b6098",
+    "mailchimp_web_id": 9309876
+  },
+  {
+    "slug": "5-en-vivo",
+    "titulo": "Fiesta de Fin de Año 2026 · 5 En vivo",
+    "cuando": "Miércoles 9 de diciembre · 4:00 p.m. Miami",
+    "envio_utc": "2026-12-09T21:00:00Z",
+    "asunto": "🎥 Ya estamos en vivo: Fiesta de Fin de Año Bonum",
+    "preheader": "Haz clic y únete al brindis del equipo.",
+    "archivo": "5-en-vivo.html",
+    "mailchimp_id": "4d4a8412f2",
+    "mailchimp_web_id": 9309877
+  }
+]

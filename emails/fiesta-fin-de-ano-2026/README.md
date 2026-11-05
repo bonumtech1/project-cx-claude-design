@@ -1,9 +1,11 @@
 # Fiesta de Fin de Año Bonum 2026
 
-Cinco correos con el sistema de diseño de Bonum Coaching (azul sobre blanco, Work Sans como respaldo de Canva Sans, botón naranja en píldora y barra azul al cierre). Se basan en la secuencia de 2025, que se envió a la audiencia «bonum coaching» con los suscritos de email.
+Cinco correos con el sistema de diseño de Bonum Coaching (azul sobre blanco, Work Sans como respaldo de Canva Sans, botón naranja en píldora y barra azul al cierre). Se basan en la secuencia de 2025.
+
+**Audiencia:** lista «bonum coaching», etiqueta «Fiesta Fin de Año 2026» (96 suscritos): Equipo Bonum + bonum coach + Bonum Todos, sin Inversionistas Bonum ni Inversionistas Reales.
 
 - `build.py` genera los HTML y `manifest.json` (asunto, preheader, fecha de envío e id de Mailchimp).
-- En Mailchimp están como **borradores**, todavía sin programar.
+- En Mailchimp están **programados** en las fechas de la tabla. No hay correos a 2 semanas ni a 1 semana antes.
 
 | # | Correo | Envío (hora Miami) | Asunto |
 |---|---|---|---|

@@ -6,6 +6,8 @@ Cinco correos con el sistema de diseño de Bonum Coaching (azul sobre blanco, Wo
 
 - `build.py` genera los HTML y `manifest.json` (asunto, preheader, fecha de envío e id de Mailchimp).
 - En Mailchimp están **programados** en las fechas de la tabla. No hay correos a 2 semanas ni a 1 semana antes.
+- 11 nov: el save the date original salió con el contenido de ejemplo de una plantilla antigua de Mailchimp. Las campañas se habían copiado de las de 2025 y esa plantilla ignoró el HTML. Ese mismo día se envió `1b-save-the-date-correccion` con una disculpa. Los recordatorios 2 a 5 se volvieron a crear como campañas HTML nuevas y se borraron las copias rotas.
+- Para revisar una campaña antes de programarla, descarga el contenido guardado en Mailchimp (`GET /campaigns/{id}/content`) y compruébalo, en vez de fiarte del HTML local.
 
 | # | Correo | Envío (hora Miami) | Asunto |
 |---|---|---|---|

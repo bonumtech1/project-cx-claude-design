@@ -174,6 +174,32 @@ EMAILS = [
         ],
     },
     {
+        "slug": "1b-save-the-date-correccion",
+        "titulo": "Fiesta de Fin de Año 2026 · 1b Save the date (versión correcta)",
+        "cuando": "Por definir · reenvío del save the date",
+        "envio_utc": "",
+        "asunto": "Disculpa el correo anterior: Save the date de nuestra Fiesta de Fin de Año 📅",
+        "preheader": "Este es el correo correcto: miércoles 9 de diciembre · 4:00 p.m. Miami.",
+        "rows": [
+            kicker("Fiesta de Fin de Año 2026"),
+            h1("Guarda la fecha: cerramos el año juntos"),
+            p("<b>Te pedimos disculpas.</b> Hace un rato te llegó un correo nuestro con un texto de prueba "
+              "por un error técnico. Este es el correo que queríamos enviarte.",
+              f"background:{BLUE_100};border-radius:16px;padding:14px 18px"),
+            image(SAVE_THE_DATE, "Save the date: Fiesta de Fin de Año Bonum, miércoles 9 de diciembre de 2026, 4:00 p.m. hora Miami"),
+            p("Hola, *|FNAME|*:"),
+            p("El 2026 nos deja crecimiento, aprendizajes y muchas conversaciones que valieron la pena. "
+              "Queremos despedirlo como sabemos hacerlo: con gratitud, alegría y conexión."),
+            p("Por eso te invitamos a la <b>Fiesta de Fin de Año Bonum</b>, un encuentro virtual para celebrar "
+              "lo que construimos este año como comunidad."),
+            ficha(FECHA, con_enlace=False),
+            button("Agregar a mi calendario", GCAL),
+            p("Estamos preparando la celebración y en las próximas semanas te contaremos más. "
+              "Por ahora solo te pedimos una cosa: reserva este espacio en tu agenda."),
+            firma(),
+        ],
+    },
+    {
         "slug": "2-dia-antes",
         "titulo": "Fiesta de Fin de Año 2026 · 2 Un día antes",
         "cuando": "Martes 8 de diciembre · 10:00 a.m. Miami",

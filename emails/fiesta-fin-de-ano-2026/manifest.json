@@ -7,8 +7,17 @@
     "asunto": "📅 Save the date: Fiesta de Fin de Año Bonum",
     "preheader": "Miércoles 9 de diciembre · 4:00 p.m. Miami. Reserva el espacio.",
     "archivo": "1-save-the-date.html",
-    "mailchimp_id": "446b9d2ac8",
-    "mailchimp_web_id": 9309873
+    "mailchimp_id": "446b9d2ac8"
+  },
+  {
+    "slug": "1b-save-the-date-correccion",
+    "titulo": "Fiesta de Fin de Año 2026 · 1b Save the date (versión correcta)",
+    "cuando": "Por definir · reenvío del save the date",
+    "envio_utc": "",
+    "asunto": "Disculpa el correo anterior: Save the date de nuestra Fiesta de Fin de Año 📅",
+    "preheader": "Este es el correo correcto: miércoles 9 de diciembre · 4:00 p.m. Miami.",
+    "archivo": "1b-save-the-date-correccion.html",
+    "mailchimp_id": "7e05419299"
   },
   {
     "slug": "2-dia-antes",
@@ -18,8 +27,8 @@
     "asunto": "Mañana es nuestra Fiesta de Fin de Año Bonum ✨",
     "preheader": "Miércoles 9 de diciembre · 4:00 p.m. Miami. Aquí tienes el enlace.",
     "archivo": "2-dia-antes.html",
-    "mailchimp_id": "7bc59b80b7",
-    "mailchimp_web_id": 9309874
+    "mailchimp_id": "0e7b8d1909",
+    "mailchimp_id_roto": "7bc59b80b7"
   },
   {
     "slug": "3-mismo-dia",
@@ -29,8 +38,8 @@
     "asunto": "Hoy es la Fiesta de Fin de Año Bonum 🎉",
     "preheader": "Nos vemos hoy a las 4:00 p.m. Miami en Google Meet.",
     "archivo": "3-mismo-dia.html",
-    "mailchimp_id": "0dee514f1e",
-    "mailchimp_web_id": 9309875
+    "mailchimp_id": "8cc28d7e09",
+    "mailchimp_id_roto": "0dee514f1e"
   },
   {
     "slug": "4-una-hora-antes",
@@ -40,8 +49,8 @@
     "asunto": "⏰ En 1 hora comienza nuestra Fiesta de Fin de Año",
     "preheader": "Ten a mano el enlace, tu detalle festivo y tu bebida para el brindis.",
     "archivo": "4-una-hora-antes.html",
-    "mailchimp_id": "88b47b6098",
-    "mailchimp_web_id": 9309876
+    "mailchimp_id": "f26adb5a9e",
+    "mailchimp_id_roto": "88b47b6098"
   },
   {
     "slug": "5-en-vivo",
@@ -51,7 +60,7 @@
     "asunto": "🎥 Ya estamos en vivo: Fiesta de Fin de Año Bonum",
     "preheader": "Haz clic y únete al brindis del equipo.",
     "archivo": "5-en-vivo.html",
-    "mailchimp_id": "4d4a8412f2",
-    "mailchimp_web_id": 9309877
+    "mailchimp_id": "18f57bc950",
+    "mailchimp_id_roto": "4d4a8412f2"
   }
 ]

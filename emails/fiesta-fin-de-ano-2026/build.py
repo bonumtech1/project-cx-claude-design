@@ -19,6 +19,8 @@ FONT = "'Work Sans', 'Helvetica Neue', Arial, sans-serif"  # respaldo de Canva S
 
 LOGO = "https://mcusercontent.com/ad5f5afa7046a9d156f583075/images/54891c33-8d7b-8865-ee0c-443833f8b8bb.png"
 SAVE_THE_DATE = "https://mcusercontent.com/ad5f5afa7046a9d156f583075/images/ed2c6774-988c-2708-5892-4ee1460c8a52.png"
+ARTE = "https://mcusercontent.com/ad5f5afa7046a9d156f583075/images/ebffc552-a29f-a376-3713-b65bb84c6661.png"
+ARTE_ALT = "Fiesta Fin de Año Bonum, miércoles 9 de diciembre de 2026, 4:00 p.m. hora Miami"
 
 # --- Evento ------------------------------------------------------------------
 MEET = "https://meet.google.com/yoj-qynu-bix"
@@ -209,6 +211,7 @@ EMAILS = [
         "rows": [
             kicker("Fiesta de Fin de Año 2026"),
             h1("¡Mañana celebramos juntos!"),
+            image(ARTE, ARTE_ALT),
             p("Hola, *|FNAME|*:"),
             p("Ya está todo listo para cerrar el año en equipo. Mañana nos encontramos en Google Meet "
               "para compartir, reconocernos y brindar por todo lo que vivimos en 2026."),
@@ -230,6 +233,7 @@ EMAILS = [
         "rows": [
             kicker("Fiesta de Fin de Año 2026"),
             h1("¡Hoy es el día!"),
+            image(ARTE, ARTE_ALT),
             p("Hola, *|FNAME|*:"),
             p("Esta tarde nos reunimos para celebrar el año que compartimos como comunidad Bonum. "
               "Guarda el enlace y deja un espacio libre en tu agenda para estar con nosotros."),
@@ -249,6 +253,7 @@ EMAILS = [
         "rows": [
             kicker("Fiesta de Fin de Año 2026"),
             h1("Falta una hora para celebrar"),
+            image(ARTE, ARTE_ALT),
             p("Hola, *|FNAME|*:"),
             p("Solo pasamos por aquí para recordarte que en una hora damos inicio a nuestra "
               "<b>Fiesta de Fin de Año Bonum</b>."),
@@ -276,6 +281,7 @@ EMAILS = [
             button("Unirme ahora", MEET, big=True),
             p(f'Google Meet: <a href="{MEET}" style="color:{NAVY_700};font-weight:700">{MEET_SHORT}</a><br>'
               f'Por teléfono: {TEL} · PIN {PIN}', "text-align:center"),
+            image(ARTE, ARTE_ALT),
             p("Ten a tu lado tu bebida para el brindis y acompáñanos a cerrar el año. 🥂"),
             firma("Te esperamos dentro 💙"),
         ],

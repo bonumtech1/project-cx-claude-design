@@ -21,6 +21,7 @@ LOGO = "https://mcusercontent.com/ad5f5afa7046a9d156f583075/images/54891c33-8d7b
 SAVE_THE_DATE = "https://mcusercontent.com/ad5f5afa7046a9d156f583075/images/ed2c6774-988c-2708-5892-4ee1460c8a52.png"
 ARTE = "https://mcusercontent.com/ad5f5afa7046a9d156f583075/images/ebffc552-a29f-a376-3713-b65bb84c6661.png"
 ARTE_ALT = "Fiesta Fin de Año Bonum, miércoles 9 de diciembre de 2026, 4:00 p.m. hora Miami"
+BARAJA = "https://mcusercontent.com/ad5f5afa7046a9d156f583075/images/3147d381-ad27-9c2a-ef91-c76867e58953.png"
 
 # --- Evento ------------------------------------------------------------------
 MEET = "https://meet.google.com/yoj-qynu-bix"
@@ -79,6 +80,20 @@ def button(label, href, big=False):
             f'role="presentation"><tr><td align="center" style="background:{ORANGE_600};border-radius:9999px">'
             f'<a href="{href}" style="display:block;padding:{pad};font-family:{FONT};font-size:{size};font-weight:700;'
             f'color:#ffffff;text-decoration:none;border-radius:9999px">{label}</a></td></tr></table></td></tr>')
+
+
+def checklist(items):
+    """Lista de cosas que traer: icono en círculo blue-100, título en navy y una línea de explicación."""
+    filas = "".join(
+        f'<tr><td valign="top" style="padding:0 16px 18px 0;width:48px"><table role="presentation" border="0" cellpadding="0" '
+        f'cellspacing="0"><tr><td align="center" valign="middle" style="width:48px;height:48px;background:{BLUE_100};'
+        f'border-radius:9999px;font-size:24px;line-height:48px">{icono}</td></tr></table></td>'
+        f'<td valign="top" style="padding:2px 0 18px"><p style="margin:0;font-family:{FONT};font-size:17px;font-weight:700;'
+        f'line-height:1.35;color:{NAVY_700}">{titulo}</p><p style="margin:4px 0 0;font-family:{FONT};font-size:15px;'
+        f'line-height:1.5;color:{INK_700}">{texto}</p></td></tr>'
+        for icono, titulo, texto in items)
+    return (f'<tr><td class="px" style="padding:14px 48px 0"><table role="presentation" width="100%" border="0" '
+            f'cellpadding="0" cellspacing="0">{filas}</table></td></tr>')
 
 
 def lista(items):
@@ -198,6 +213,32 @@ EMAILS = [
             button("Agregar a mi calendario", GCAL),
             p("Estamos preparando la celebración y en las próximas semanas te contaremos más. "
               "Por ahora solo te pedimos una cosa: reserva este espacio en tu agenda."),
+            firma(),
+        ],
+    },
+    {
+        "slug": "1c-faltan-2-semanas",
+        "titulo": "Fiesta de Fin de Año 2026 · 1c Faltan 2 semanas",
+        "cuando": "Miércoles 25 de noviembre · 10:30 a.m. Miami",
+        "envio_utc": "",
+        "asunto": "⏳ Faltan 2 semanas: lo que necesitas para la Fiesta de Fin de Año",
+        "preheader": "Una baraja de póker, tu outfit festivo y, si te apetece, una copita de vino.",
+        "rows": [
+            kicker("Fiesta de Fin de Año 2026"),
+            h1("¡Faltan 2 semanas!"),
+            image(ARTE, ARTE_ALT),
+            p("Hola, *|FNAME|*:"),
+            p("En dos semanas nos encontramos para cerrar el año juntos y ya estamos afinando los últimos detalles. "
+              "Para que la fiesta salga redonda, te pedimos que tengas listo lo siguiente:"),
+            checklist([
+                ("🃏", "Una baraja de cartas de póker", "La vamos a necesitar durante la fiesta. Tenla a mano junto a tu computadora."),
+                ("✨", "Tu outfit festivo", "Brillos, colores, un accesorio divertido: lo que te haga sentir de fiesta."),
+                ("🍷", "Tu copita de vino y algo para picar", "Para quien le apetezca, así brindamos juntos por el año que cerramos."),
+            ]),
+            image(BARAJA, "Ilustración de cuatro cartas de póker: prepara tu baraja para la Fiesta Fin de Año"),
+            ficha(FECHA),
+            button("Agregar a mi calendario", GCAL),
+            p("Muy pronto te contaremos más sobre lo que estamos preparando. ¡Va a estar muy bueno!"),
             firma(),
         ],
     },

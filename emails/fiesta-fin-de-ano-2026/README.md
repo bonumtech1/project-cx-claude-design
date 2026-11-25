@@ -12,6 +12,7 @@ Cinco correos con el sistema de diseño de Bonum Coaching (azul sobre blanco, Wo
 | # | Correo | Envío (hora Miami) | Asunto |
 |---|---|---|---|
 | 1 | Save the date | Mié 11 nov · 10:00 a.m. | 📅 Save the date: Fiesta de Fin de Año Bonum |
+| 1c | Faltan 2 semanas (enviado 25 nov) | Mié 25 nov · 10:26 a.m. | ⏳ Faltan 2 semanas: lo que necesitas para la Fiesta de Fin de Año |
 | 2 | Un día antes | Mar 8 dic · 10:00 a.m. | Mañana es nuestra Fiesta de Fin de Año Bonum ✨ |
 | 3 | Mismo día | Mié 9 dic · 9:00 a.m. | Hoy es la Fiesta de Fin de Año Bonum 🎉 |
 | 4 | Una hora antes | Mié 9 dic · 3:00 p.m. | ⏰ En 1 hora comienza nuestra Fiesta de Fin de Año |
